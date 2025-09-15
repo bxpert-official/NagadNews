@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nagad News 24</title>
+
+  <!-- CSS Links -->
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- CSS Links -->
+
+</head>
+
+<body>
+  <header>
+    <!-- ShareBazar Section -->
+    <div class="container-fluid mt-1" id="shareBazar">
+      <div class="row" style="background-color: #6c757d85; padding: 0; margin: 0; height: 34px;">
+        <div class="col-sm-2 p-0">
+          <p class="gbgs"> আন্তর্জাতিক </p>
+        </div>
+        <div class="col-sm-10">
+          <marquee id="shareBazar-marquee" behavior="scroll" direction="left" scrollamount="8" scrolldelay="100">
+            <div id="ticker" class="news-text">আন্তর্জাতিক খবর লোড হচ্ছে...</div>
+          </marquee>
+        </div>
+      </div>
+    </div>
+    <!-- TopBar Start -->
+    <div class="topBarSec container">
+      <div class="row">
+        <div class="col-2 text-center topbarLeft">
+          <div id="clock">লোড হচ্ছে...</div>
+          <div id="date"></div>
+        </div>
+        <div class="col-8 text-center">
+          <a href="#"><img class="topBarMainLogo" src="./img/nn-Square.png" alt="NAGAD NEWS 24"></a>
+        </div>
+        <div class="col-2 topbarRight">
+          <ul class="socialMediaLinks">
+            <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href=""><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- TopBar End -->
+    <div class="container-fluid mt-1" id="breakingNews">
+      <div class="row" style="background-color: #0d95bee0; padding: 0; margin: 0; height: 34px;">
+        <div class="col-2 p-0">
+          <p class="gbgs"> সর্বশেষ </p>
+        </div>
+        <div class="col-10">
+          <marquee id="news-marquee" behavior="scroll" direction="left" scrollamount="8" scrolldelay="100"
+            style="color: white;">
+            Loading breaking news...
+          </marquee>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navbar Section  -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light" id="mainMenu">
+    <div class="container-fluid text-center">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#">সর্বশেষ</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              জাতীয়
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">রাজধানী</a></li>
+              <li><a class="dropdown-item" href="#">জলবায়ূ ও পরিবেশ</a></li>
+              <li><a class="dropdown-item" href="#">আইন</a></li>
+              <li><a class="dropdown-item" href="#">সংস্কার</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              রাজনীতি
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">নির্বাচন</a></li>
+              <li><a class="dropdown-item" href="#">জাতীয় নিরাপত্তা</a></li>
+              <li><a class="dropdown-item" href="#">নীতি</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              আন্তর্জাতিক
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">আফ্রিকা</a></li>
+              <li><a class="dropdown-item" href="#">আমেরিকা</a></li>
+              <li><a class="dropdown-item" href="#">এশিয়া</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              অর্থনীতি
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">বাংলাদেশ ব্যাংক</a></li>
+              <li><a class="dropdown-item" href="#">শেয়ার বাজার</a></li>
+              <li><a class="dropdown-item" href="#">বিশ্ব বাণিজ্য</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              ব্যবসা ও বাণিজ্য
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">এয়ারলাইন্স</a></li>
+              <li><a class="dropdown-item" href="#">অটোস</a></li>
+              <li><a class="dropdown-item" href="#">সি-স্যুট</a></li>
+              <li><a class="dropdown-item" href="#">ডিল</a></li>
+              <li><a class="dropdown-item" href="#">আয়</a></li>
+              <li><a class="dropdown-item" href="#">এনার্জি এন্ড অয়েল</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              খেলাধূলা
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">ক্রিকেট</a></li>
+              <li><a class="dropdown-item" href="#">ফুটবল</a></li>
+              <li><a class="dropdown-item" href="#">বাস্কেটবল</a></li>
+              <li><a class="dropdown-item" href="#">গলফ</a></li>
+              <li><a class="dropdown-item" href="#">হকি</a></li>
+              <li><a class="dropdown-item" href="#">অলিম্পিক</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              টেকনোলোজি
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">গ্যাজেট</a></li>
+              <li><a class="dropdown-item" href="#">টিপস</a></li>
+              <li><a class="dropdown-item" href="#">বিজ্ঞান</a></li>
+              <li><a class="dropdown-item" href="#">অটোমোবাইল</a></li>
+              <li><a class="dropdown-item" href="#">সাইবার জগৎ</a></li>
+              <li><a class="dropdown-item" href="#">এনার্জি এন্ড অয়েল</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              মতামত
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">সম্পাদকীয়</a></li>
+              <li><a class="dropdown-item" href="#">কলাম</a></li>
+              <li><a class="dropdown-item" href="#">সাক্ষাৎকার</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">প্রবাস</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              লাইফ স্টাইল
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">কেরিয়ার</a></li>
+              <li><a class="dropdown-item" href="#">সৌন্দর্য</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              চাকরি
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">নিয়োগ</a></li>
+              <li><a class="dropdown-item" href="#">পরামর্শ</a></li>
+              <li><a class="dropdown-item" href="#">সাক্ষাৎকার</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              স্বাস্থ্য
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">বিষয়</a></li>
+              <li><a class="dropdown-item" href="#">স্বাস্থ্যসেবা</a></li>
+              <li><a class="dropdown-item" href="#">ফার্মা</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              শিক্ষা
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">ভর্তি</a></li>
+              <li><a class="dropdown-item" href="#">পরীক্ষা</a></li>
+              <li><a class="dropdown-item" href="#">বৃত্তি</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              বিনোদন
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">ভর্তি</a></li>
+              <li><a class="dropdown-item" href="#">পরীক্ষা</a></li>
+              <li><a class="dropdown-item" href="#">বৃত্তি</a></li>
+            </ul>
+          </li>
+        </ul>
+        <!-- <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form> -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- ************* Body Section ***************** -->
+  <!-- ******** Ad ********  -->
+  <div class="slimAd container">
+    <a href="#" class="slimAd"><img class="w-100" src="./img/slim-ad.png" alt=""></a>
+  </div>
+  <br>
+  <!-- \\\\\\\\\\\ Songbad Shironam Section //////////// -->
+  <section id="nationalNews mt-5" class="container">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="./img/bonna.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title cardNewsHeadingTxt">ভারি বৃষ্টি: প্লাবিত হতে পারে ৯ জেলার নিম্নাঞ্চল</h5>
+            <p class="card-text">সিলেট, ময়মনসিংহ, চট্টগ্রাম ও রংপুরে এবং উজানে ভারতের ত্রিপুরা, পশ্চিমবঙ্গ ও আসামে গত ২৪
+              ঘণ্টায় ভারি থেকে অতি ভারি বৃষ্টিপাত হয়েছে।</p>
+            <br>
+            <a href="#" class="readArticleBtn">বিস্তারিত</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="./img//nirbacon.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title cardNewsHeadingTxt">নির্ধারিত ছয় মাসের আগেই নতুন বেতন কাঠামো চূড়ান্ত হবে</h5>
+            <p class="card-text">নির্ধারিত ছয় মাসের আগেই নতুন বেতন কাঠামো চূড়ান্ত হবে বলে প্রধান উপদেষ্টাকে জানিয়েছেন
+              জাতীয় বেতন কমিশনের চেয়ারম্যান সাবেক অর্থসচিব ও পল্লী কর্ম-সহায়ক ফাউন্ডেশনের চেয়ারম্যান জাকির আহমেদ খান।
+            </p>
+            <br>
+            <a href="#" class="readArticleBtn">বিস্তারিত</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card" style="width: 18rem;">
+          <img src="./img/bonna.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title cardNewsHeadingTxt">ভারি বৃষ্টি: প্লাবিত হতে পারে ৯ জেলার নিম্নাঞ্চল</h5>
+            <p class="card-text">সিলেট, ময়মনসিংহ, চট্টগ্রাম ও রংপুরে এবং উজানে ভারতের ত্রিপুরা, পশ্চিমবঙ্গ ও আসামে গত ২৪
+              ঘণ্টায় ভারি থেকে অতি ভারি বৃষ্টিপাত হয়েছে।</p>
+            <br>
+            <a href="#" class="readArticleBtn">বিস্তারিত</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 topOpinionSector">
+        <div class="card mb-3 motamotBox" style="max-width: 540px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="./img/component.webp" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body motamotCardBody">
+                <h5 class="card-title motamotTitleTopRight">মতামত</h5>
+                <p class="card-text motamotArticleRight">পশ্চিমবঙ্গ ও আসামে গত ২৪ ঘণ্টায় ভারি থেকে অতি ভারি বৃষ্টিপাত
+                  হয়েছে।</p>
+                <a href="#"><small class="text-muted">সম্পূর্ন পরুন</small></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3 motamotBox" style="max-width: 540px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="./img/component.webp" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body motamotCardBody">
+                <h5 class="card-title motamotTitleTopRight">মতামত</h5>
+                <p class="card-text motamotArticleRight">পশ্চিমবঙ্গ ও আসামে গত ২৪ ঘণ্টায় ভারি থেকে অতি ভারি বৃষ্টিপাত
+                  হয়েছে।</p>
+                <a href="#"><small class="text-muted">সম্পূর্ন পরুন</small></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="card mb-3 motamotBox" style="max-width: 540px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="./img/component.webp" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body motamotCardBody">
+                <h5 class="card-title motamotTitleTopRight">মতামত</h5>
+                <p class="card-text motamotArticleRight">পশ্চিমবঙ্গ ও আসামে গত ২৪ ঘণ্টায় ভারি থেকে অতি ভারি বৃষ্টিপাত
+                  হয়েছে।</p>
+                <a href="#"><small class="text-muted">সম্পূর্ন পরুন</small></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  <!-- JS Links -->
+  <script src="./js/jquery-3.7.1.slim.js"></script>
+  <script src="./js/popper.min.js"></script>
+  <script src="./js/bootstrap.min.js"></script>
+  <script src="./js/fontawsome.min.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/breakingnews.js"></script>
+  <!-- JS Links -->
+
+
+
+</body>
+
+</html>
+
+
+
+<!-- ((((((((((((((((( AD Section Middle ))))))))))))))))))) -->
+
+<section class="adSectionMiddle mt-5 container">
+  <div class="row">
+    <a href="#" class="slimAd"><img class="w-100" src="./img/slim-ad.png" alt=""></a>
+  </div>
+
+  <div class="row mt-2">
+    <div class="col-6"><a href="#"><img class="w-100" src="./img/slim-ad2.png" alt=""></a></div>
+    <div class="col-6"><a href="#"><img class="w-100" src="./img/slim-ad2.png" alt=""></a></div>
+  </div>
+</section>
+
+<!-- ((((((((((((((((( AD Section Middle End ))))))))))))))))))) -->
+
+
+<div class="card" style="width: 18rem;">
+  <img src="..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.
+    </p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>

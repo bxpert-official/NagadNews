@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Galada&family=Noto+Sans+Bengali:wght@100..900&family=Noto+Serif+Bengali:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&family=Tiro+Bangla:ital@0;1&display=swap');
+@import url('https://fonts.maateen.me/adorsho-lipi/font.css');
+@import url('https://fonts.maateen.me/bensen-handwriting/font.css');
+@import url('https://fonts.maateen.me/charu-chandan-hard-stroke/font.css');
+/* Font-Family  */
+/* font-family: 'BenSen Handwriting', cursive;
+font-family: 'Adorsho Lipi', sans-serif;
+font-family:  "Noto Serif Bengali", serif;
+font-family: 'Charu Chandan Hard Stroke', sans-serif; */
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Adorsho Lipi', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+}
+
+marquee#news-marquee {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+div#ticker {
+    font-weight: bold;
+    color: black;
+    padding: 5px;
+}
+
+.gbgs {
+    font-size: medium;
+    font-weight: 700;
+    background: crimson;
+    color: white;
+    padding: 5px 10px;
+    text-align: center;
+    margin-top: 0px;
+}
+
+/* Clock Section  */
+#clock {
+    font-weight: bold;
+    color: #333;
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    font-family: "Noto Serif Bengali", serif;
+}
+
+#date {
+    font-size: 14px;
+    color: #555;
+    font-family: "Noto Serif Bengali", serif;
+    font-weight: bold;
+}
+
+.socialMediaLinks {
+    display: flex;
+    margin: 0;
+}
+
+.socialMediaLinks li {
+    display: inline-block;
+}
+
+.socialMediaLinks li a {
+    color: #ff8c19;
+    font-size: 24px;
+    padding: 5px;
+}
+
+.topBarMainLogo {
+    width: 300px;
+}
+
+.topbarLeft {
+    align-items: center;
+    align-content: center;
+}
+
+.topbarRight {
+    align-content: center;
+    align-items: center;
+}
+
+#mainMenu ul li a {
+    font-weight: bold;
+    font-size: 16px;
+    font-family: "Noto Serif Bengali", serif;
+}
+
+ul.dropdown-menu.show {
+    background: #2aa2c6;
+}
+
+ul.dropdown-menu.show a {
+    color: white;
+}
+
+ul.dropdown-menu.show a:hover {
+    color: #000000;
+}
+
+/* \\\\\\\\\\\ Body Section ///////// */
+h5.card-title {
+    font-weight: bold;
+    font-family: 'Noto Serif Bengali';
+}
+
+p.card-text {
+    color: #4e4e4e;
+}
+
+.readArticleBtn {
+    color: orange;
+    /* background: black; */
+    padding: 5px 10px;
+    /* border: 2px solid red; */
+    border-radius: 5px;
+    margin-left: 68%;
+}
+
+.card-text {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    /* show only 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+img.card-img-top {
+    height: 200px;
+}
+
+.topOpinionSector {
+    /* border: 0.5px solid gray; */
+}
+
+.smallprofileImgOpinion {
+    width: 100;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.opinion {
+    border-right: 0.5px solid gray;
+}
+
+.motamotArticleRight {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    /* show only 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.motamotBox {
+    padding: 0 !important;
+}
+p.card-text.motamotArticleRight {
+    font-size: 12px;
+    padding: 0 10px;
+}
+.motamotCardBody{
+    padding: 0;
+}
+h5.card-title.motamotTitleTopRight {
+    padding: 0 10px;
+    margin-bottom: 0;
+}
